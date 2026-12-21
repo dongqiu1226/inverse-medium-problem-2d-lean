@@ -12,15 +12,15 @@ The combined proof uses explicit analytic inputs, including operator composition
 
 ## Reading the proofs
 
-Paths are relative to the extracted source archive. The [concordance](TheoremMap.md) uses stable manuscript labels and provides the revised TeX line numbers. The [original index](Results34.tsv) records all 159 distinct indexed declarations, including intermediate steps.
+Browse the [Lean source tree](Lean/src), [full declaration index](Lean/Mapping.md) and [analytic inputs](Lean/Parameters21.md). The [concordance](TheoremMap.md) uses stable manuscript labels and provides the revised TeX line numbers. The [original index](Results34.tsv) records all 159 distinct indexed declarations, including intermediate steps.
 
 | Manuscript | Formal entry | File and line |
 |---|---|---|
-| Theorem 1.1 | `Helmholtz.Main.theorem_1_1_direct` | `src/Standalone21.lean:107` |
-| Theorem 1.2 | `Helmholtz.Main.theorem_1_2` | `src/WFB3FinishMain.lean:56` |
-| Theorem 1.3 | `Helmholtz.Instability.P1HS.Cone.theorem_1_3` | `src/WFC3FinishMain.lean:49` |
-| Corollary 1.1 | `Helmholtz.Instability.P1HS.Cone.corollary_1_1` | `src/WFC3FinishMain.lean:58` |
-| Combined estimates | `Helmholtz.Instability.P1HS.Cone.full_rates_21` | `src/FullRates21.lean:54` |
+| Theorem 1.1 | `Helmholtz.Main.theorem_1_1_direct` | [`src/Standalone21.lean:107`](Lean/src/Standalone21.lean#L107) |
+| Theorem 1.2 | `Helmholtz.Main.theorem_1_2` | [`src/WFB3FinishMain.lean:56`](Lean/src/WFB3FinishMain.lean#L56) |
+| Theorem 1.3 | `Helmholtz.Instability.P1HS.Cone.theorem_1_3` | [`src/WFC3FinishMain.lean:49`](Lean/src/WFC3FinishMain.lean#L49) |
+| Corollary 1.1 | `Helmholtz.Instability.P1HS.Cone.corollary_1_1` | [`src/WFC3FinishMain.lean:58`](Lean/src/WFC3FinishMain.lean#L58) |
+| Combined estimates | `Helmholtz.Instability.P1HS.Cone.full_rates_21` | [`src/FullRates21.lean:54`](Lean/src/FullRates21.lean#L54) |
 
 The [axiom audit](Axioms.tsv) covers 346 declarations. All use only standard Lean axioms. The [kernel replay record](Audit.txt) distinguishes the 54,644 declarations in the baseline from subsequent incremental checks.
 
