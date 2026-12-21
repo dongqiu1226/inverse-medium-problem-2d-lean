@@ -1,0 +1,15 @@
+caller	callee
+Helmholtz.Instability.P1HS.Cone.compact_results_21	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.packets
+Helmholtz.Instability.P1HS.Cone.compact_results_21	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.disk_front
+Helmholtz.Instability.P1HS.Cone.compact_results_21	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.all_multipliers
+Helmholtz.Instability.P1HS.Cone.compact_results_21	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.local_error
+Helmholtz.Instability.P1HS.Cone.compact_results_21	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.compact_transport
+Helmholtz.Instability.P1HS.Cone.compact_results_21	Helmholtz.Instability.P1HS.Cone.joint_concrete_21
+Helmholtz.Instability.P1HS.Cone.compact_results_21	Helmholtz.Instability.P1HS.Cone.PhysicalPropagation.PlaneTheory.compact
+Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.local_error	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.finite_core
+Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.local_error	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.residual_to_smoothing
+Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.compact_transport	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.compact_trace
+Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.compact_transport	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.residual_to_smoothing
+Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.all_multipliers	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.residual_to_smoothing
+Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.all_multipliers	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.compact_jets
+Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.residual_to_smoothing	Helmholtz.Instability.P1HS.Cone.WFC1.RigidStrip.Surface.DiskClass.smoothing_from_graphs

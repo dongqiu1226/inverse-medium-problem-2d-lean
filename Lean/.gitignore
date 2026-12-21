@@ -1,0 +1,7 @@
+.lake/
+build/
+clean/
+*.log
+*.olean*
+*.ilean
+types.json

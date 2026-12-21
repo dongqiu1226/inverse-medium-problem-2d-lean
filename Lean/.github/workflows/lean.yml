@@ -1,0 +1,44 @@
+name: Lean validation
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scan.cjs
+      - run: node verify.cjs
+      - run: sha256sum --check --quiet SHA256SUMS
+  kernel:
+    needs: source
+    runs-on: [self-hosted, linux, lean433]
+    if: github.event_name == 'workflow_dispatch'
+    timeout-minutes: 4320
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          lake exe cache get
+          lake env node build.cjs
+          lake env node check.cjs
+        env:
+          JOBS: '1'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kernel-evidence
+          path: |
+            audit.log
+            replay.log
+            coverage.tsv
+            types.json
+            scan.tsv
