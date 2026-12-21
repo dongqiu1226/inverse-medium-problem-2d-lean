@@ -18,7 +18,7 @@ For example, the combined estimate assumes compact spectral action, a finite-cov
 
 ## Reproduce the checks
 
-Use Node.js 24 and tar from the repository root. The first command needs no Lean installation. It verifies the archive digest, extracts a temporary copy, checks the module hashes and archived proof paths, and compares the public tables with their archived versions.
+Use Node.js 24 with tar on Windows or unzip on Linux and macOS from the repository root. The first command needs no Lean installation. It verifies the archive digest, extracts a temporary copy, checks the module hashes and archived proof paths, and compares the public tables with their archived versions.
 
 ```sh
 node verify.cjs
