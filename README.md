@@ -26,7 +26,7 @@ The [axiom audit](Axioms.tsv) covers 346 declarations. All use only standard Lea
 
 ## Reproducing the checks
 
-Use Node.js 24 and tar. From the repository root, run the offline archive and index checks with
+Use Node.js 24 with tar on Windows or unzip on Linux and macOS. From the repository root, run the offline archive and index checks with
 
 ```sh
 node verify.cjs
