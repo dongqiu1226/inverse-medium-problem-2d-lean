@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and record the commit used for verification."
+title: "Inverse medium scattering in two dimensions — Lean 4 formalization"
+type: software
+authors:
+  - name: "Helmholtz2DLean contributors"
+repository-code: "https://github.com/dongqiu1226/inverse-medium-problem-2d-lean"
+license: MIT
+keywords:
+  - Lean 4
+  - Mathlib
+  - inverse scattering
+  - increasing stability
+preferred-citation:
+  type: unpublished
+  title: "Increasing stability for inverse medium scattering with multi-frequency data in two dimensions"
+  authors:
+    - family-names: Qiu
+      given-names: Dong
+    - family-names: Xu
+      given-names: Xiang
+    - family-names: Zhao
+      given-names: Ruiting
+    - family-names: Zhao
+      given-names: Yue
+  year: 2026
+  url: "https://github.com/dongqiu1226/inverse-medium-problem-2d-lean/blob/main/manuscript.pdf"
