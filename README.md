@@ -2,7 +2,7 @@
 
 **Dong Qiu, Xiang Xu, Ruiting Zhao, and Yue Zhao**
 
-[Read the paper (PDF)](manuscript.pdf) · [Lean source and proof guide (ZIP)](LeanSource.zip) · [34 results](TheoremMap.md) · [Verification guide](Verification.md)
+[Read the paper (PDF)](manuscript.pdf) · [Lean source and proof guide (ZIP)](LeanSource.zip) · [Main proofs](MainProofs.md) · [34 results](TheoremMap.md) · [Verification guide](Verification.md)
 
 ## Manuscript and proofs
 
