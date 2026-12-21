@@ -12,13 +12,16 @@ const mode = process.argv[2] || 'source'
 assert(['source', 'full', 'resume'].includes(mode), 'Expected source, full or resume')
 const dir = fs.mkdtempSync(path.join(root, '.check-'))
 const run = (bin, args, cwd = dir) => cp.execFileSync(bin, args, {cwd, stdio:'inherit'})
+const extract = dest => process.platform === 'win32'
+  ? run('tar', ['-xf', archive, '-C', dest])
+  : run('unzip', ['-q', archive, '-d', dest])
 try {
-  run('tar', ['-xf', archive, '-C', dir])
+  extract(dir)
   run(process.execPath, ['scan.cjs'])
   run(process.execPath, ['verify.cjs'])
   for (const name of ['Results34.tsv','Axioms.tsv']) {
     const copy = path.join(root, name)
-    if (fs.existsSync(copy)) assert.equal(fs.readFileSync(copy,'utf8').trimEnd(), fs.readFileSync(path.join(dir,name),'utf8').trimEnd(), name)
+    if (fs.existsSync(copy)) assert.equal(fs.readFileSync(copy,'utf8').replace(/\r/g, '').trimEnd(), fs.readFileSync(path.join(dir,name),'utf8').replace(/\r/g, '').trimEnd(), name)
   }
   const tree = path.join(root, 'Lean')
   if (fs.existsSync(tree)) {
@@ -33,7 +36,7 @@ try {
     const out = path.join(root, '.lean-rebuild')
     if (mode === 'full') {
       fs.mkdirSync(out)
-      run('tar', ['-xf', archive, '-C', out])
+      extract(out)
     } else {
       for (const name of fs.readdirSync(dir,{recursive:true})) {
         const item = path.join(dir,name)
